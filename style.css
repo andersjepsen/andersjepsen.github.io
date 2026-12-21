@@ -197,9 +197,11 @@ a { color: inherit; }
 .portrait {
   position: relative;
   width: 64%;
+  height: auto;
   aspect-ratio: 1;
   border-radius: 50%;
   object-fit: cover;
+  object-position: 50% 40%;
   display: block;
 }
 
