@@ -289,7 +289,7 @@ main { padding-bottom: 2rem; }
   height: 3.2rem;
   border-radius: 50%;
   background: var(--orange);
-  color: var(--cream);
+  color: #2b120c;
   font: 700 1rem/1 var(--font-body);
   letter-spacing: .05em;
   box-shadow: 0 0 0 5px var(--bg), 0 0 0 10px var(--red);
@@ -568,9 +568,9 @@ main { padding-bottom: 2rem; }
   --ink-soft: #b9bdc2;
   --yellow: #f7cf1a;
   --orange: #ff9a33;
-  --red: #e52a22;
+  --red: #d01012;
   --magenta: #1d6fd8;
-  --purple: #2b8a4c;
+  --purple: #237841;
   --deep: #0e0f10;
   --cream: #ffffff;
   --footer-bg: #16181a;
@@ -734,6 +734,7 @@ main { padding-bottom: 2rem; }
 [data-style="brick"] .timeline__years { border-radius: 4px; background: var(--yellow); }
 [data-style="brick"] .timeline__role { font-weight: 800; }
 [data-style="brick"] .timeline li { border-color: rgba(255, 255, 255, .25); }
+[data-style="brick"] .timeline__place { opacity: 1; }
 
 [data-style="brick"] .chips li {
   border-radius: 6px;
@@ -759,8 +760,9 @@ main { padding-bottom: 2rem; }
   --ink-soft: #586074;
   --yellow: #f8d038;
   --orange: #f08838;
-  --red: #e04848;
-  --magenta: #4878e0;
+  --red: #c62f2f;
+  --magenta: #3563c9;
+  --green: #2e7d32;
   --purple: #36557d;
   --deep: #2c3040;
   --cream: #fbfbf7;
@@ -781,8 +783,9 @@ main { padding-bottom: 2rem; }
   --ink-soft: #a6b4cc;
   --yellow: #f8d848;
   --orange: #f89848;
-  --red: #f06060;
-  --magenta: #6890f0;
+  --red: #c62f2f;
+  --magenta: #3563c9;
+  --green: #2e7d32;
   --purple: #24395e;
   --deep: #060a14;
   --cream: #f4f6fb;
@@ -949,7 +952,9 @@ main { padding-bottom: 2rem; }
 }
 [data-style="pixel"] .card--orange  { --c: var(--orange); }
 [data-style="pixel"] .card--magenta { --c: var(--magenta); }
-[data-style="pixel"] .card--purple  { --c: #48a048; }
+[data-style="pixel"] .card--purple  { --c: var(--green); }
+[data-style="pixel"] .card.card--orange a,
+[data-style="pixel"] .card.card--orange .card__meta { color: #1c2030; }
 [data-style="pixel"] .card::after,
 [data-style="pixel"] .card--orange::after {
   content: "\25BC";
@@ -1003,7 +1008,7 @@ main { padding-bottom: 2rem; }
   box-shadow: 4px 4px 0 rgba(0, 0, 0, .22);
 }
 [data-style="pixel"] .chips li:hover { transform: translate(-2px, -2px); }
-[data-style="pixel"] .chips li:nth-child(5n+4) { background: #48a048; }
+[data-style="pixel"] .chips li:nth-child(5n+4) { background: var(--green); }
 
 [data-style="pixel"] .footer::before {
   right: 0;
