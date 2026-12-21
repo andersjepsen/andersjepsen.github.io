@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Anders Jepsen</title>
+  <!-- TODO: one-line description for search engines and link previews -->
+  <meta name="description" content="[PLACEHOLDER: one-line description of you]">
+  <meta name="theme-color" content="#f4e6cf">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT,WONK@9..144,400..900,100,1&family=DM+Sans:opsz,wght@9..40,400..700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    // Set theme before first paint to avoid a flash.
+    (function () {
+      var t = localStorage.getItem("theme");
+      if (!t) t = matchMedia("(prefers-color-scheme: dark)").matches ? "night" : "day";
+      document.documentElement.dataset.theme = t;
+    })();
+  </script>
+</head>
+<body>
+
+  <button class="toggle" id="theme-toggle" type="button" aria-label="Switch between day and night">
+    <span class="toggle__disc" aria-hidden="true"></span>
+    <span class="toggle__label">Night</span>
+  </button>
+
+  <!-- ============ HERO ============ -->
+  <header class="hero">
+    <div class="hero__text">
+      <p class="eyebrow">Hej, I'm</p>
+      <h1 class="hero__name">Anders<br>Jepsen</h1>
+      <!-- TODO: your tagline -->
+      <p class="hero__tagline">[PLACEHOLDER: one-line tagline, e.g. role and where you are based]</p>
+    </div>
+
+    <div class="hero__portrait">
+      <div class="rings" aria-hidden="true"></div>
+      <!-- TODO: put your photo at assets/photo.jpg and replace the div below with:
+           <img class="portrait" src="assets/photo.jpg" alt="Portrait of Anders Jepsen"> -->
+      <div class="portrait portrait--placeholder" role="img" aria-label="Photo placeholder">
+        <span>Photo</span>
+      </div>
+    </div>
+  </header>
+
+  <div class="dots" aria-hidden="true"></div>
+
+  <main>
+    <!-- ============ ABOUT ============ -->
+    <section class="section about" id="about">
+      <h2 class="section__title"><span class="num">01</span> About</h2>
+      <div class="about__body">
+        <!-- TODO: 2-4 sentences about you -->
+        <p class="lead">[PLACEHOLDER: an opening sentence about who you are and what you do.]</p>
+        <p>[PLACEHOLDER: a few more sentences. Where you live, what you care about at work, what you do when you are not working.]</p>
+      </div>
+    </section>
+
+    <!-- ============ WORK / THINGS I'VE MADE ============ -->
+    <section class="section" id="work">
+      <h2 class="section__title"><span class="num">02</span> Things I've made</h2>
+      <ul class="cards">
+        <!-- TODO: one <li> per project. Delete cards you don't need. -->
+        <li class="card card--red">
+          <h3>[Project name]</h3>
+          <p>[PLACEHOLDER: one line on what it is.]</p>
+          <a href="#">[Link text] &rarr;</a>
+        </li>
+        <li class="card card--orange">
+          <h3>[Project name]</h3>
+          <p>[PLACEHOLDER: one line on what it is.]</p>
+          <a href="#">[Link text] &rarr;</a>
+        </li>
+        <li class="card card--magenta">
+          <h3>[Project name]</h3>
+          <p>[PLACEHOLDER: one line on what it is.]</p>
+          <a href="#">[Link text] &rarr;</a>
+        </li>
+        <li class="card card--purple">
+          <h3>[Project name]</h3>
+          <p>[PLACEHOLDER: one line on what it is.]</p>
+          <a href="#">[Link text] &rarr;</a>
+        </li>
+      </ul>
+    </section>
+
+    <div class="waves" aria-hidden="true">
+      <svg viewBox="0 0 1200 120" preserveAspectRatio="none">
+        <path class="w1" d="M0 20 Q150 -20 300 20 T600 20 T900 20 T1200 20 V120 H0Z"/>
+        <path class="w2" d="M0 40 Q150 0 300 40 T600 40 T900 40 T1200 40 V120 H0Z"/>
+        <path class="w3" d="M0 60 Q150 20 300 60 T600 60 T900 60 T1200 60 V120 H0Z"/>
+        <path class="w4" d="M0 80 Q150 40 300 80 T600 80 T900 80 T1200 80 V120 H0Z"/>
+        <path class="w5" d="M0 100 Q150 60 300 100 T600 100 T900 100 T1200 100 V120 H0Z"/>
+      </svg>
+    </div>
+
+    <!-- ============ WORK HISTORY ============ -->
+    <section class="section" id="history">
+      <h2 class="section__title"><span class="num">03</span> Work</h2>
+      <ol class="timeline">
+        <!-- TODO: one <li> per job, newest first -->
+        <li>
+          <span class="timeline__years">[20XX &ndash; now]</span>
+          <span class="timeline__role">[Role]</span>
+          <span class="timeline__place">[Company]</span>
+        </li>
+        <li>
+          <span class="timeline__years">[20XX &ndash; 20XX]</span>
+          <span class="timeline__role">[Role]</span>
+          <span class="timeline__place">[Company]</span>
+        </li>
+        <li>
+          <span class="timeline__years">[20XX &ndash; 20XX]</span>
+          <span class="timeline__role">[Role / Education]</span>
+          <span class="timeline__place">[Company / School]</span>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ============ INTERESTS ============ -->
+    <section class="section" id="interests">
+      <h2 class="section__title"><span class="num">04</span> Into</h2>
+      <ul class="chips">
+        <!-- TODO: interests, hobbies, things you like -->
+        <li>[Interest]</li>
+        <li>[Interest]</li>
+        <li>[Interest]</li>
+        <li>[Interest]</li>
+        <li>[Interest]</li>
+        <li>[Interest]</li>
+      </ul>
+    </section>
+  </main>
+
+  <!-- ============ CONTACT ============ -->
+  <footer class="footer" id="contact">
+    <div class="footer__inner">
+      <h2 class="footer__title">Say hej</h2>
+      <!-- TODO: check links, add or remove as needed -->
+      <ul class="links">
+        <li><a class="pill pill--red" href="https://www.linkedin.com/in/andersjepsen/">LinkedIn</a></li>
+        <li><a class="pill pill--orange" href="https://github.com/andersjepsen">GitHub</a></li>
+        <li><a class="pill pill--magenta" href="#">[Email / other]</a></li>
+      </ul>
+      <p class="footer__small">&copy; <span id="year">2026</span> Anders Jepsen</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
