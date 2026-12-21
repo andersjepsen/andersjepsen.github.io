@@ -9,23 +9,34 @@
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT,WONK@9..144,400..900,100,1&family=DM+Sans:opsz,wght@9..40,400..700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT,WONK@9..144,400..900,100,1&family=DM+Sans:opsz,wght@9..40,400..700&family=Rubik:wght@400..900&family=Press+Start+2P&family=Pixelify+Sans:wght@400..700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
   <script>
-    // Set theme before first paint to avoid a flash.
+    // Set style and theme before first paint to avoid a flash.
     (function () {
+      var d = document.documentElement;
       var t = localStorage.getItem("theme");
       if (!t) t = matchMedia("(prefers-color-scheme: dark)").matches ? "night" : "day";
-      document.documentElement.dataset.theme = t;
+      var s = localStorage.getItem("style");
+      if (["groovy", "brick", "pixel"].indexOf(s) < 0) s = "groovy";
+      d.dataset.theme = t;
+      d.dataset.style = s;
     })();
   </script>
 </head>
 <body>
 
-  <button class="toggle" id="theme-toggle" type="button" aria-label="Switch between day and night">
-    <span class="toggle__disc" aria-hidden="true"></span>
-    <span class="toggle__label">Night</span>
-  </button>
+  <nav class="controls" aria-label="Page style">
+    <div class="styles" role="group" aria-label="Style">
+      <button type="button" data-set-style="groovy" aria-pressed="true">Groovy</button>
+      <button type="button" data-set-style="brick" aria-pressed="false">Brick</button>
+      <button type="button" data-set-style="pixel" aria-pressed="false">Pixel</button>
+    </div>
+    <button class="toggle" id="theme-toggle" type="button" aria-label="Switch between day and night">
+      <span class="toggle__disc" aria-hidden="true"></span>
+      <span class="toggle__label">Night</span>
+    </button>
+  </nav>
 
   <!-- ============ HERO ============ -->
   <header class="hero">
