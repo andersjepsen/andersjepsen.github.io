@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Anders Jepsen</title>
+  <meta name="description" content="Anders Jepsen, senior developer at Trifork, based in Vejle, Denmark.">
+  <meta name="theme-color" content="#f4e6cf">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT,WONK@9..144,400..900,100,1&family=DM+Sans:opsz,wght@9..40,400..700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    // Set theme before first paint to avoid a flash.
+    (function () {
+      var t = localStorage.getItem("theme");
+      if (!t) t = matchMedia("(prefers-color-scheme: dark)").matches ? "night" : "day";
+      document.documentElement.dataset.theme = t;
+    })();
+  </script>
+</head>
+<body>
+
+  <button class="toggle" id="theme-toggle" type="button" aria-label="Switch between day and night">
+    <span class="toggle__disc" aria-hidden="true"></span>
+    <span class="toggle__label">Night</span>
+  </button>
+
+  <!-- ============ HERO ============ -->
+  <header class="hero">
+    <div class="hero__text">
+      <p class="eyebrow">Hej, I'm</p>
+      <h1 class="hero__name">Anders</h1>
+      <p class="hero__tagline">Senior developer at Trifork. Living by the fjord in Vejle, Denmark.</p>
+    </div>
+
+    <div class="hero__portrait">
+      <div class="rings" aria-hidden="true"></div>
+      <img class="portrait" src="assets/photo.jpg" alt="Anders smiling on a sailboat, wearing a wide-brimmed hat and life vest" width="800" height="800">
+    </div>
+  </header>
+
+  <div class="dots" aria-hidden="true"></div>
+
+  <main>
+    <!-- ============ ABOUT ============ -->
+    <section class="section about" id="about">
+      <h2 class="section__title"><span class="num">01</span> About</h2>
+      <div class="about__body">
+        <p class="lead">I build things for the web, mostly the parts people see and touch.</p>
+        <p>I work as a senior developer at Trifork, with React, TypeScript, Next.js and GraphQL as everyday tools. Before that I built frontends at Billetten, Mindworking and Magenta, and started out as a technologist at Designit. I have a master's in Medialogy from Aalborg University, specialised in interaction.</p>
+        <p>Away from the keyboard you will probably find me at sea, preferably behind the helm in a stiff breeze.</p>
+      </div>
+    </section>
+
+    <!-- ============ WORK / THINGS I'VE MADE ============ -->
+    <section class="section" id="work">
+      <h2 class="section__title"><span class="num">02</span> Things I've made</h2>
+      <ul class="cards">
+        <!-- TODO: one <li> per project. Delete cards you don't need. -->
+        <li class="card card--red">
+          <h3>[Project name]</h3>
+          <p>[PLACEHOLDER: one line on what it is.]</p>
+          <a href="#">[Link text] &rarr;</a>
+        </li>
+        <li class="card card--orange">
+          <h3>[Project name]</h3>
+          <p>[PLACEHOLDER: one line on what it is.]</p>
+          <a href="#">[Link text] &rarr;</a>
+        </li>
+        <li class="card card--magenta">
+          <h3>[Project name]</h3>
+          <p>[PLACEHOLDER: one line on what it is.]</p>
+          <a href="#">[Link text] &rarr;</a>
+        </li>
+        <li class="card card--purple">
+          <h3>[Project name]</h3>
+          <p>[PLACEHOLDER: one line on what it is.]</p>
+          <a href="#">[Link text] &rarr;</a>
+        </li>
+      </ul>
+    </section>
+
+    <div class="waves" aria-hidden="true">
+      <svg viewBox="0 0 1200 120" preserveAspectRatio="none">
+        <path class="w1" d="M0 20 Q150 -20 300 20 T600 20 T900 20 T1200 20 V120 H0Z"/>
+        <path class="w2" d="M0 40 Q150 0 300 40 T600 40 T900 40 T1200 40 V120 H0Z"/>
+        <path class="w3" d="M0 60 Q150 20 300 60 T600 60 T900 60 T1200 60 V120 H0Z"/>
+        <path class="w4" d="M0 80 Q150 40 300 80 T600 80 T900 80 T1200 80 V120 H0Z"/>
+        <path class="w5" d="M0 100 Q150 60 300 100 T600 100 T900 100 T1200 100 V120 H0Z"/>
+      </svg>
+    </div>
+
+    <!-- ============ WORK HISTORY ============ -->
+    <section class="section" id="history">
+      <h2 class="section__title"><span class="num">03</span> Work</h2>
+      <ol class="timeline">
+        <li>
+          <span class="timeline__years">2022 &ndash; now</span>
+          <span class="timeline__role">Senior Developer</span>
+          <span class="timeline__place">Trifork</span>
+        </li>
+        <li>
+          <span class="timeline__years">2021 &ndash; 2022</span>
+          <span class="timeline__role">Frontend Developer</span>
+          <span class="timeline__place">Billetten</span>
+        </li>
+        <li>
+          <span class="timeline__years">2019 &ndash; 2021</span>
+          <span class="timeline__role">Frontend Developer</span>
+          <span class="timeline__place">Mindworking</span>
+        </li>
+        <li>
+          <span class="timeline__years">2017 &ndash; 2019</span>
+          <span class="timeline__role">Frontend Developer / UX Designer</span>
+          <span class="timeline__place">Magenta</span>
+        </li>
+        <li>
+          <span class="timeline__years">2014 &ndash; 2016</span>
+          <span class="timeline__role">Technologist, Digital Experience</span>
+          <span class="timeline__place">Designit</span>
+        </li>
+        <li>
+          <span class="timeline__years">2012 &ndash; 2014</span>
+          <span class="timeline__role">MSc, Medialogy</span>
+          <span class="timeline__place">Aalborg University</span>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ============ INTERESTS ============ -->
+    <section class="section" id="interests">
+      <h2 class="section__title"><span class="num">04</span> Into</h2>
+      <ul class="chips">
+        <li>Sailing</li>
+        <li>Nintendo games</li>
+        <li>Coffee</li>
+        <li>Lighting</li>
+        <li>Physical media</li>
+        <li>Interaction design</li>
+        <li>React &amp; TypeScript</li>
+      </ul>
+    </section>
+  </main>
+
+  <!-- ============ CONTACT ============ -->
+  <footer class="footer" id="contact">
+    <div class="footer__inner">
+      <h2 class="footer__title">Say hej</h2>
+      <p class="footer__text">Up for a coffee and a chat? Find me on LinkedIn.</p>
+      <ul class="links">
+        <li><a class="pill pill--orange" href="https://www.linkedin.com/in/andersjepsen/">LinkedIn &rarr;</a></li>
+      </ul>
+      <p class="footer__small">&copy; <span id="year">2026</span> Anders Jepsen</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
